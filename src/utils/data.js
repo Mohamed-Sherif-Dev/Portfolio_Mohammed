@@ -61,6 +61,7 @@ import SaaSPlatfor from "../assets/images/SaaS-Platfor.png";
 import DoctorBook from "../assets/images/DoctorBook.png";
 import Platfrom from "../assets/images/Platfrom.png";
 import FlowSync from "../assets/images/FlowSync.png";
+import LadingPage from "../assets/images/سكون برو _ جهاز تدليك الرقبة والأكتاف الحراري اللاسلكي - الدفع عند الاستلام - Google Chrome 09_12_2026 04_31_12 م.png";
 
 export const SKILLS_CATEGORY = [
   {
@@ -134,16 +135,31 @@ export const STATS = [
 ];
 
 export const PROJECTS = [
+
+  {
+    id: 42,
+    title: "سكون برو — قالب صفحة هبوط لمنتج واحد (الدفع عند الاستلام COD)",
+    description:
+      "قالب صفحة هبوط عالي التحويل (Single Product Landing Page) مخصص للتجارة الإلكترونية بنظام الدفع عند الاستلام (Cash on Delivery) في مصر والسعودية ودول الخليج، وموجّه لحملات الإعلانات المدفوعة (TikTok Ads، Meta Ads، Snapchat Ads).",
+    image: LadingPage,
+    tags: [
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "Framer Motion",
+    ],
+    liveUrl: "https://premium-cod-landing-page-developmen.vercel.app",
+    githubUrl: "https://github.com/Mohamed-Sherif-Dev/Premium-COD-Landing-Page-Development-1.git",
+    featured: true,
+    category: "Frontend",
+  },
+
   {
     id: 41,
-
     title: "FlowSync AI | AI-Powered Project Management Dashboard",
-
     description:
       "Enterprise-grade AI-powered project management dashboard designed to streamline team collaboration, task organization, analytics, and productivity through an intuitive SaaS interface featuring Kanban boards, interactive dashboards, AI recommendations, notifications, and responsive user experience.",
-
     image: FlowSync,
-
     tags: [
       "Next.js",
       "React",
@@ -158,13 +174,9 @@ export const PROJECTS = [
       "AI UI",
       "Dashboard",
     ],
-
     liveUrl: "https://flow-sync-ai-frontend.vercel.app",
-
     githubUrl: "https://github.com/Mohamed-Sherif-Dev/FlowSync-AI-Frontend",
-
     featured: true,
-
     category: "Frontend",
   },
 

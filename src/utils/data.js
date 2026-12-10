@@ -62,6 +62,7 @@ import DoctorBook from "../assets/images/DoctorBook.png";
 import Platfrom from "../assets/images/Platfrom.png";
 import FlowSync from "../assets/images/FlowSync.png";
 import LadingPage from "../assets/images/سكون برو _ جهاز تدليك الرقبة والأكتاف الحراري اللاسلكي - الدفع عند الاستلام - Google Chrome 09_12_2026 04_31_12 م.png";
+import LadingPage2 from "../assets/images/LadingPage2.png";
 
 export const SKILLS_CATEGORY = [
   {
@@ -135,6 +136,30 @@ export const STATS = [
 ];
 
 export const PROJECTS = [
+
+
+    {
+    id: 43,
+    title: "أوريليا ريزيدنسز (AURELIA RESIDENCES) — صفحة هبوط عقارية فاخرة لتوليد العملاء المحتملين",
+    description:
+    "قالب صفحة هبوط عقارية فاخر ومصمم خصيصاً لزيادة التحويلات وجذب العملاء المحتملين (Lead Generation) للمطورين العقاريين وشركات التسويق العقاري في مصر والسعودية والإمارات ودول الخليج. يتميز التصميم بهوية بصرية راقية (الأخضر الغامق، العاجي الدافئ، والبرونزي) مع دعم كامل للغة العربية واتجاه RTL، وبنية بيانات مركزية تتيح تخصيص اسم المشروع والوحدات وخطط السداد والعملات وصيغ الهواتف لكل سوق بسهولة تامة دون تعديل مكونات الواجهة.",
+    image: LadingPage2,
+    tags: [
+      "Next.js 16",
+      "TypeScript",
+      "Tailwind CSS",
+      "Framer Motion",
+      "React 19",
+      "Lucide React",
+      "SEO Optimization",
+      "Responsive Design",
+      "RTL Architecture",
+    ],
+    liveUrl: "https://luxury-real-estate-lead-generation-iota.vercel.app",
+    githubUrl: "https://github.com/Mohamed-Sherif-Dev/Luxury-Real-Estate-Lead-Generation-Landing-Page.git",
+    featured: true,
+    category: "Frontend",
+  },
 
   {
     id: 42,

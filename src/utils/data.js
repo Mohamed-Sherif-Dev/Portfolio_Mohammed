@@ -63,7 +63,7 @@ import Platfrom from "../assets/images/Platfrom.png";
 import FlowSync from "../assets/images/FlowSync.png";
 import LadingPage from "../assets/images/سكون برو _ جهاز تدليك الرقبة والأكتاف الحراري اللاسلكي - الدفع عند الاستلام - Google Chrome 09_12_2026 04_31_12 م.png";
 import LadingPage2 from "../assets/images/LadingPage2.png";
-
+import SportivaImg from "../assets/images/SPORTIVA _ Performance Sportswear, Footwear & Gym Gear - Google Chrome 14_12_2026 04_46_54 م.png";
 export const SKILLS_CATEGORY = [
   {
     title: "Frontend",
@@ -136,13 +136,37 @@ export const STATS = [
 ];
 
 export const PROJECTS = [
-
-
-    {
-    id: 43,
-    title: "أوريليا ريزيدنسز (AURELIA RESIDENCES) — صفحة هبوط عقارية فاخرة لتوليد العملاء المحتملين",
+  {
+    id: 44,
+    title:
+      "سبورتيفا (SPORTIVA) – منصة تجارة إلكترونية رياضية متكاملة (Full Stack)",
     description:
-    "قالب صفحة هبوط عقارية فاخر ومصمم خصيصاً لزيادة التحويلات وجذب العملاء المحتملين (Lead Generation) للمطورين العقاريين وشركات التسويق العقاري في مصر والسعودية والإمارات ودول الخليج. يتميز التصميم بهوية بصرية راقية (الأخضر الغامق، العاجي الدافئ، والبرونزي) مع دعم كامل للغة العربية واتجاه RTL، وبنية بيانات مركزية تتيح تخصيص اسم المشروع والوحدات وخطط السداد والعملات وصيغ الهواتف لكل سوق بسهولة تامة دون تعديل مكونات الواجهة.",
+      "منصة تجارة إلكترونية رياضية متكاملة مبنية بمعمارية Full Stack حديثة، تدعم العربية والإنجليزية بالكامل (RTL/LTR) ونظام عملة السوق المصري مع الدفع عند الاستلام (COD). تتضمن قاعدة بيانات PostgreSQL معزولة بسياسات أمان RLS، مصادقة Supabase Auth، تخزين صور المنتجات عبر Supabase Storage، دالة ذرية (Atomic RPC) لإنشاء الطلبات وخصم المخزون ومنع التكرار، حساب الأسعار والكوبونات على السيرفر، بالإضافة إلى لوحة تحكم إدارة (Admin Dashboard) شاملة لإدارة المنتجات والمتغيرات والمخزون والطلبات والعملاء والكوبونات.",
+    image: SportivaImg,
+    tags: [
+      "Next.js 16",
+      "React 19",
+      "TypeScript",
+      "Tailwind CSS v4",
+      "Supabase",
+      "PostgreSQL & RLS",
+      "Zustand",
+      "React Hook Form",
+      "Zod",
+      "Framer Motion",
+      "RTL/LTR Architecture",
+    ],
+    liveUrl: "https://sportiva-sage.vercel.app",
+    githubUrl: "https://github.com/Mohamed-Sherif-Dev/SPORTIVA",
+    featured: true,
+    category: "Full Stack",
+  },
+  {
+    id: 43,
+    title:
+      "أوريليا ريزيدنسز (AURELIA RESIDENCES) — صفحة هبوط عقارية فاخرة لتوليد العملاء المحتملين",
+    description:
+      "قالب صفحة هبوط عقارية فاخر ومصمم خصيصاً لزيادة التحويلات وجذب العملاء المحتملين (Lead Generation) للمطورين العقاريين وشركات التسويق العقاري في مصر والسعودية والإمارات ودول الخليج. يتميز التصميم بهوية بصرية راقية (الأخضر الغامق، العاجي الدافئ، والبرونزي) مع دعم كامل للغة العربية واتجاه RTL، وبنية بيانات مركزية تتيح تخصيص اسم المشروع والوحدات وخطط السداد والعملات وصيغ الهواتف لكل سوق بسهولة تامة دون تعديل مكونات الواجهة.",
     image: LadingPage2,
     tags: [
       "Next.js 16",
@@ -156,7 +180,8 @@ export const PROJECTS = [
       "RTL Architecture",
     ],
     liveUrl: "https://luxury-real-estate-lead-generation-iota.vercel.app",
-    githubUrl: "https://github.com/Mohamed-Sherif-Dev/Luxury-Real-Estate-Lead-Generation-Landing-Page.git",
+    githubUrl:
+      "https://github.com/Mohamed-Sherif-Dev/Luxury-Real-Estate-Lead-Generation-Landing-Page.git",
     featured: true,
     category: "Frontend",
   },
@@ -167,14 +192,10 @@ export const PROJECTS = [
     description:
       "قالب صفحة هبوط عالي التحويل (Single Product Landing Page) مخصص للتجارة الإلكترونية بنظام الدفع عند الاستلام (Cash on Delivery) في مصر والسعودية ودول الخليج، وموجّه لحملات الإعلانات المدفوعة (TikTok Ads، Meta Ads، Snapchat Ads).",
     image: LadingPage,
-    tags: [
-      "Next.js",
-      "TypeScript",
-      "Tailwind CSS",
-      "Framer Motion",
-    ],
+    tags: ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion"],
     liveUrl: "https://premium-cod-landing-page-developmen.vercel.app",
-    githubUrl: "https://github.com/Mohamed-Sherif-Dev/Premium-COD-Landing-Page-Development-1.git",
+    githubUrl:
+      "https://github.com/Mohamed-Sherif-Dev/Premium-COD-Landing-Page-Development-1.git",
     featured: true,
     category: "Frontend",
   },

@@ -64,6 +64,7 @@ import FlowSync from "../assets/images/FlowSync.png";
 import LadingPage from "../assets/images/سكون برو _ جهاز تدليك الرقبة والأكتاف الحراري اللاسلكي - الدفع عند الاستلام - Google Chrome 09_12_2026 04_31_12 م.png";
 import LadingPage2 from "../assets/images/LadingPage2.png";
 import SportivaImg from "../assets/images/SPORTIVA _ Performance Sportswear, Footwear & Gym Gear - Google Chrome 14_12_2026 04_46_54 م.png";
+import NexoraImg from "../assets/images/NexoraImg.png";
 export const SKILLS_CATEGORY = [
   {
     title: "Frontend",
@@ -136,6 +137,33 @@ export const STATS = [
 ];
 
 export const PROJECTS = [
+  {
+    id: 45,
+    title: "نيكسورا (Nexora) — منصة تجارة إلكترونية متكاملة (Full Stack)",
+    description:
+      "منصة تجارة إلكترونية متكاملة بتجربة عربية كاملة (RTL) مبنية بمعمارية حديثة تشمل واجهة متجر سريعة، بحثاً وفلترة متقدمة، سلة تسوق ومفضلة، إتمام طلب مع التحقق الكامل للأسعار والمخزون والكوبونات على الخادم، حسابات عملاء وإدارة عناوين، ولوحة تحكم إدارة شاملة للمنتجات ورفع الصور المباشر، الطلبات، الأقسام، المخزون، التقييمات، وإعدادات المتجر.",
+    image: NexoraImg,
+    tags: [
+      "Next.js 16",
+      "React 19",
+      "TypeScript",
+      "Tailwind CSS v4",
+      "Supabase",
+      "PostgreSQL & RLS",
+      "Supabase Storage",
+      "Zustand",
+      "React Hook Form",
+      "Zod",
+      "Framer Motion",
+      "RTL Architecture",
+    ],
+    liveUrl: "https://nexora-modern-tech-commerce.vercel.app",
+    githubUrl:
+      "https://github.com/Mohamed-Sherif-Dev/Nexora-Modern-Tech-Commerce",
+    featured: true,
+    category: "Full Stack",
+  },
+
   {
     id: 44,
     title:

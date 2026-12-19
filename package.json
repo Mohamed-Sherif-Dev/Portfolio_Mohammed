@@ -11,6 +11,8 @@
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.1.13",
+    "@upstash/ratelimit": "^2.2.4",
+    "@upstash/redis": "^1.41.1",
     "framer-motion": "^12.23.21",
     "lucide-react": "^0.544.0",
     "react": "^19.1.1",

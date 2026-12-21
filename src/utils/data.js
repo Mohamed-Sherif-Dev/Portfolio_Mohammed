@@ -48,6 +48,7 @@ import FlowSync from "../assets/images/FlowSync.png";
 import LadingPage from "../assets/images/سكون برو _ جهاز تدليك الرقبة والأكتاف الحراري اللاسلكي - الدفع عند الاستلام - Google Chrome 09_12_2026 04_31_12 م.png";
 import LadingPage2 from "../assets/images/LadingPage2.png";
 import SportivaImg from "../assets/images/SPORTIVA _ Performance Sportswear, Footwear & Gym Gear - Google Chrome 14_12_2026 04_46_54 م.png";
+import meridia from "../assets/images/meridia.png";
 import NexoraImg from "../assets/images/NexoraImg.png";
 export const SKILLS_CATEGORY = [
   {
@@ -55,7 +56,7 @@ export const SKILLS_CATEGORY = [
     icon: Code2,
     description: "Crafting beautiful, responsive user interfaces",
     skills: [
-      { name: "React",level: 95 , color: "bg-blue-500" },
+      { name: "React", level: 95, color: "bg-blue-500" },
       { name: "TypeScript", level: 90, color: "bg-blue-600" },
       { name: "Next.js", level: 88, color: "bg-gray-800" },
       { name: "Tailwind CSS", level: 92, color: "bg-cyan-500" },
@@ -121,6 +122,28 @@ export const STATS = [
 ];
 
 export const PROJECTS = [
+  {
+    id: 34,
+    title: "MERIDIA — Luxury Travel Marketplace",
+    description:
+      "Full-stack bilingual (AR/EN with RTL/LTR) multi-vendor luxury travel marketplace built with Next.js App Router, TypeScript, Tailwind CSS, and Supabase. Features PostgreSQL with Row Level Security (RLS), role-based access control (RBAC), Supabase Auth, a live Trip Builder saving drafts to the database, a central Admin Console for managing users and provider approvals, dynamic commission architecture, and clean separation between live data and demo adapters.",
+    image: meridia,
+    tags: [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Supabase",
+      "PostgreSQL",
+      "Zod",
+      "Framer Motion",
+    ],
+    liveUrl: "https://meridia-marketplace.vercel.app",
+    githubUrl: "https://github.com/Mohamed-Sherif-Dev/meridia-marketplace",
+    featured: true,
+    category: "Full Stack",
+  },
+
   {
     id: 1,
     title: "نيكسورا (Nexora) — منصة تجارة إلكترونية متكاملة (Full Stack)",

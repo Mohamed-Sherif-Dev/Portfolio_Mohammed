@@ -50,6 +50,7 @@ import LadingPage2 from "../assets/images/LadingPage2.png";
 import SportivaImg from "../assets/images/SPORTIVA _ Performance Sportswear, Footwear & Gym Gear - Google Chrome 14_12_2026 04_46_54 م.png";
 import meridia from "../assets/images/meridia.png";
 import NexoraImg from "../assets/images/NexoraImg.png";
+import veyraHealth from "../assets/images/veyraHealth.png";
 export const SKILLS_CATEGORY = [
   {
     title: "Frontend",
@@ -122,6 +123,29 @@ export const STATS = [
 ];
 
 export const PROJECTS = [
+
+{
+    id: 35,
+    title: "Veyra Health – Multi-Tenant Healthcare SaaS Platform",
+    description:
+      "Full-stack multi-tenant healthcare platform uniting a patient booking portal, multi-branch hospital workspace (scheduling, live queues, EHR, inpatient beds, lab, pharmacy, and billing), and a super admin console—secured with PostgreSQL Row-Level Security (RLS), role-based access control, and transactional double-booking prevention.",
+    image: veyraHealth,
+    tags: [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Supabase",
+      "PostgreSQL",
+      "RLS",
+      "Zod",
+    ],
+    liveUrl: "https://veyra-health-mu.vercel.app",
+    githubUrl: "https://github.com/Mohamed-Sherif-Dev/veyra-health",
+    featured: true,
+    category: "Full Stack",
+  },
+
   {
     id: 34,
     title: "MERIDIA — Luxury Travel Marketplace",
